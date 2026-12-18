@@ -21,4 +21,4 @@ else:
 <img width="1262" height="347" alt="image" src="https://github.com/user-attachments/assets/49f7a05f-7307-4051-b95d-23426fff86f1" />
 
 ## Result
-The expected output is verified.
+The program executed successfully and produced the required output.
